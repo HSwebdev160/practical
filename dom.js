@@ -1,9 +1,19 @@
-let title =document.getElementById("title");
-let changeBtn =document.getElementById("changeBtn");
-let msg =document.getElementById("msg");
-let nameInput =document.getElementById("nameInput");
-let greetBtn =document.getElementById("greetBtn");
+
+const title = document.getElementById("title");
+const changeBtn = document.getElementById("changeBtn");
+const msg = document.getElementById("msg");
+const nameInput = document.getElementById("nameInput");
+const greetBtn = document.getElementById("greetBtn");
 
 
+changeBtn.addEventListener("click", function () {
+  title.textContent = "Welcome to Web Development";
+  title.style.color = "blue";
+  msg.textContent = "Button clicked!";
+});
 
-changeBtn.addEventListener( )
+
+greetBtn.addEventListener("click", function () {
+  const name = nameInput.value;
+  msg.textContent = `Hello, ${name}!`;
+});
